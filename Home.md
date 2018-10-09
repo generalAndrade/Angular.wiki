@@ -5,5 +5,6 @@ Welcome to the Angular wiki!
 ```
 ng add @angular/material
 npm install angular/cdk
+npm install --save @angular/animations
 
 ```
