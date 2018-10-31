@@ -43,7 +43,9 @@ $ touch config/database
 '''
 
 ### Create a file to put password
+
 * This file will contain user and password for database
+
 '''
 $ touch src/.env
 '''
