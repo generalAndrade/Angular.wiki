@@ -34,3 +34,16 @@ Edit file with the table definitions and use the command bellow to execute the m
 ```
 $ knex migrate:latest
 ```
+
+### Create a config file into src
+
+'''
+$ mkdir config
+$ touch config/database
+'''
+
+### Create a file to put password
+* This file will contain user and password for database
+'''
+$ touch src/.env
+'''
